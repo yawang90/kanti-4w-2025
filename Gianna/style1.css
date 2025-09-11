@@ -1,0 +1,46 @@
+body{background-color: rgb(7, 86, 147);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+
+h1{color: aliceblue;
+    text-align: center; 
+    font-size: 60px;  
+    text-underline-offset: 8px;}
+#special{color: rgb(254, 88, 88);
+        text-decoration-line: underline; }
+h2{color: aliceblue;
+    text-align: center; 
+    margin-top: 10px; 
+    font-size: 35px; 
+    text-decoration-line: underline;}
+h3{color: aliceblue;
+    text-align: center; 
+    margin-top: 30px; 
+    font-size: 20px;}
+h4{color: aliceblue;
+    text-align: center;
+    margin-left: 200px; 
+    margin-right: 200px;}
+p{color: aliceblue;
+    text-align: center;
+    margin-top: 10px; 
+    margin-left: 200px; 
+    margin-right: 200px;}
+.info-p{color: rgb(255, 152, 152);}
+a{color: rgb(254, 88, 88);
+    text-align: center;}
+img{display: block;
+    margin-left: auto; 
+    margin-right: auto;
+    border: 15px solid rgb(254, 88, 88);
+    box-shadow: 20px 10px 3px rgb(92, 145, 192);}
+ul {color: aliceblue;
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 460px; 
+    margin-right: 500px;}
+tr {color: aliceblue;
+    text-align: center;}
+table {text-align: center;
+    margin-top: 40px; 
+    margin-left: 480px; 
+    margin-right: 400px;}

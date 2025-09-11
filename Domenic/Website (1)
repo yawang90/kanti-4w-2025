@@ -1,0 +1,26 @@
+<!doctype html>
+
+<html>
+    <head>
+        <title>Klasse 4W</title>
+    </head>
+        
+    <body>
+        <ul>
+  <li>Französisch</li>
+  <li>Englisch</li>
+  <li>Deutsch</li>
+  <li>Mathematik</li>
+</ul>
+<ol>
+  <li>Drive to the end of the road</li>
+  <li>Turn right</li>
+  <li>Go straight across the first two roundabouts</li>
+  <li>Turn left at the third roundabout</li>
+  <li>The school is on your right, 300 meters up the road</li>
+</ol>
+        Hier ist mein Text
+        <h1> Hier ist mein Titel</h1>
+    </body>
+
+</html>
